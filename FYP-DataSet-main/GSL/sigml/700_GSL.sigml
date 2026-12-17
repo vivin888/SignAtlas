@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="ΕΡΩΤΗΣΗ">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamflathand/>
+      <hamfingerstraightmod/>
+      <hamextfingeru/>
+      <hampalmdl/>
+      <hamshouldertop/>
+      <hamlrat/>
+      <hamclose/>
+      <hammoveol/>
+      <hamsmallmod/>
+      <hamfast/>
+      <hamhalt/>
+      <hamrepeatfromstart/>
+      <hamreplace/>
+      <hamfinger2/>
+      <hamthumbacrossmod/>
+      <hamextfingeru/>
+      <hamcircleo/>
+      <hamsmallmod/>
+      <hamparbegin/>
+      <hamreplace/>
+      <hamfinger2/>
+      <hamfingerbendmod/>
+      <hamthumbacrossmod/>
+      <hammoved/>
+      <hamsmallmod/>
+      <hamparend/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

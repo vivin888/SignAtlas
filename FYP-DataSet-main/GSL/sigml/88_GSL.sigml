@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="ΜΑΥΡΟΣ">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamfist/>
+      <hamthumboutmod/>
+      <hamextfingeru/>
+      <hampalml/>
+      <hamunderchin/>
+      <hamseqbegin/>
+      <hamtouch/>
+      <hamthumb/>
+      <hamfingerpad/>
+      <hamseqend/>
+      <hamparbegin/>
+      <hammoveo/>
+      <hamsmallmod/>
+      <hamhalt/>
+      <hamreplace/>
+      <hamextfingeruo/>
+      <hamparend/>
+      <hamshoulders/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

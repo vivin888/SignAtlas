@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="ΠΟΤΕ">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamfinger2/>
+      <hamthumboutmod/>
+      <hampinky/>
+      <hamextfingerl/>
+      <hambetween/>
+      <hamextfingerul/>
+      <hampalmd/>
+      <hamlrat/>
+      <hamshoulders/>
+      <hambetween/>
+      <hamchest/>
+      <hamseqbegin/>
+      <hamclose/>
+      <hamfingertip/>
+      <hamthumb/>
+      <hamseqend/>
+      <hamparbegin/>
+      <hammoveor/>
+      <hamlargemod/>
+      <hamfast/>
+      <hamreplace/>
+      <hamextfingeruo/>
+      <hambetween/>
+      <hamextfingero/>
+      <hamparend/>
+      <hamshoulders/>
+      <hambetween/>
+      <hamchest/>
+      <hamlrbeside/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

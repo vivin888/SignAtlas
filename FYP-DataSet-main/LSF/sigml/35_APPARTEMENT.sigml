@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="APPARTEMENT">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamfinger23spread/>
+      <hamthumboutmod/>
+      <hamextfingero/>
+      <hampalmd/>
+      <hamshouldertop/>
+      <hammoved/>
+      <hamsmallmod/>
+      <hammoveu/>
+      <hamsmallmod/>
+      <hamrepeatfromstart/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

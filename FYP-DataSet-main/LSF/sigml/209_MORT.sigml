@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="MORT">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamparbegin/>
+      <hamfinger23/>
+      <hamthumbacrossmod/>
+      <hamextfingero/>
+      <hampalmu/>
+      <hamplus/>
+      <hamfinger23/>
+      <hamthumbacrossmod/>
+      <hamextfingeror/>
+      <hampalmd/>
+      <hamparend/>
+      <hamclose/>
+      <hamparbegin/>
+      <hamreplace/>
+      <hamextfingerol/>
+      <hampalmd/>
+      <hammovel/>
+      <hamlargemod/>
+      <hamarcu/>
+      <hamparbegin/>
+      <hamfingermidjoint/>
+      <hammiddlefinger/>
+      <hamhandback/>
+      <hamplus/>
+      <hamfingerpad/>
+      <hammiddlefinger/>
+      <hamparend/>
+      <hamtouch/>
+      <hamparend/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

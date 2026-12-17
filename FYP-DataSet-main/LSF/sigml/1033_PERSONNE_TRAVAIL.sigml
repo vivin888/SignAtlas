@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="PERSONNE + TRAVAIL">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamfinger2/>
+      <hamfingerbendmod/>
+      <hamthumboutmod/>
+      <hamextfingerur/>
+      <hampalml/>
+      <hamshouldertop/>
+      <hamlrat/>
+      <hamclose/>
+      <hammoved/>
+      <hamplus/>
+      <hamparbegin/>
+      <hamfist/>
+      <hamthumbacrossmod/>
+      <hamextfingerol/>
+      <hampalml/>
+      <hamplus/>
+      <hamfist/>
+      <hamthumbacrossmod/>
+      <hamextfingeror/>
+      <hampalmr/>
+      <hamparend/>
+      <hamshoulders/>
+      <hammoved/>
+      <hamsmallmod/>
+      <hamrepeatfromstart/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

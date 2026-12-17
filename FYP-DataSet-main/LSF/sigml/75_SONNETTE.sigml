@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="SONNETTE">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamfist/>
+      <hamthumboutmod/>
+      <hamextfingeruo/>
+      <hampalmdl/>
+      <hamshoulders/>
+      <hamlrat/>
+      <hammoveo/>
+      <hamsmallmod/>
+      <hamrepeatfromstartseveral/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="MANTEAU">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamsymmlr/>
+      <hamfist/>
+      <hamextfingerl/>
+      <hampalml/>
+      <hamshoulders/>
+      <hamlrat/>
+      <hamtouch/>
+      <hamparbegin/>
+      <hammovedl/>
+      <hamarcr/>
+      <hamtouch/>
+      <hamchest/>
+      <hamtouch/>
+      <hamreplace/>
+      <hamextfingerul/>
+      <hampalml/>
+      <hamparend/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="SUCRE">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamfinger2/>
+      <hamfingerbendmod/>
+      <hambetween/>
+      <hamfinger2/>
+      <hamextfingeru/>
+      <hampalmu/>
+      <hamcheek/>
+      <hambetween/>
+      <hamchin/>
+      <hamlrat/>
+      <hamseqbegin/>
+      <hamtouch/>
+      <hamfingertip/>
+      <hamindexfinger/>
+      <hamseqend/>
+      <hamparbegin/>
+      <hamreplace/>
+      <hampalmul/>
+      <hamcheek/>
+      <hambetween/>
+      <hamchin/>
+      <hamlrat/>
+      <hamseqbegin/>
+      <hamtouch/>
+      <hamfingertip/>
+      <hamindexfinger/>
+      <hamseqend/>
+      <hamrepeatfromstartseveral/>
+      <hamparend/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

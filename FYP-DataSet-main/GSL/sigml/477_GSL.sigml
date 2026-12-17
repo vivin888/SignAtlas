@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="ΓΛΩΣΣΑ">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamfinger23spread/>
+      <hamthumbacrossmod/>
+      <hambetween/>
+      <hamfinger23/>
+      <hamthumbacrossmod/>
+      <hamextfingerl/>
+      <hampalmdl/>
+      <hamlips/>
+      <hamclose/>
+      <hamparbegin/>
+      <hammovedo/>
+      <hamsmallmod/>
+      <hamfingerplay/>
+      <hamparend/>
+      <hamrepeatreverse/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

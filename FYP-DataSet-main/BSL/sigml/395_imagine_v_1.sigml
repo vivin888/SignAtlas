@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="imagine(v)#1">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamsymmlr/>
+      <hamfist/>
+      <hamextfingerul/>
+      <hampalmd/>
+      <hamparbegin/>
+      <hamheadtop/>
+      <hambetween/>
+      <hamhead/>
+      <hamclose/>
+      <hamplus/>
+      <hamheadtop/>
+      <hambetween/>
+      <hamhead/>
+      <hamlrat/>
+      <hamparend/>
+      <hamparbegin/>
+      <hammover/>
+      <hamlargemod/>
+      <hamreplace/>
+      <hamfinger2345/>
+      <hamthumbopenmod/>
+      <hamextfingerul/>
+      <hampalmdr/>
+      <hamparend/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

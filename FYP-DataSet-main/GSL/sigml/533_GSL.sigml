@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="ΚΡΕΑΣ">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamflathand/>
+      <hamthumboutmod/>
+      <hamextfingerui/>
+      <hamextfingeril/>
+      <hampalmd/>
+      <hamshoulders/>
+      <hamclose/>
+      <hammover/>
+      <hamrepeatfromstartseveral/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

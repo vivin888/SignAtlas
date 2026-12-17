@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="CHAPEAU">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamflathand/>
+      <hamthumboutmod/>
+      <hamextfingeru/>
+      <hampalml/>
+      <hamheadtop/>
+      <hamlrat/>
+      <hamclose/>
+      <hamparbegin/>
+      <hammovei/>
+      <hamreplace/>
+      <hamextfingerui/>
+      <hambetween/>
+      <hamextfingeri/>
+      <hampalmdl/>
+      <hamforehead/>
+      <hamlrbeside/>
+      <hamparend/>
+      <hamrepeatfromstartseveral/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

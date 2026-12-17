@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="HUILE">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamfinger2/>
+      <hamthumboutmod/>
+      <hampinky/>
+      <hamextfingerl/>
+      <hampalmr/>
+      <hamshoulders/>
+      <hamlrat/>
+      <hamcircleu/>
+      <hamsmallmod/>
+      <hamrepeatfromstart/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

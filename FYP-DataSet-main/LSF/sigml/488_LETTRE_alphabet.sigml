@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="LETTRE alphabet">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamparbegin/>
+      <hamfinger2345/>
+      <hamthumboutmod/>
+      <hammiddlefinger/>
+      <hamfingerhookmod/>
+      <hampinky/>
+      <hamfingerstraightmod/>
+      <hamextfingeru/>
+      <hampalmu/>
+      <hamplus/>
+      <hamflathand/>
+      <hamextfingerr/>
+      <hampalmur/>
+      <hamparend/>
+      <hamfingertip/>
+      <hamthumb/>
+      <hamseqbegin/>
+      <hamtouch/>
+      <hamfingerpad/>
+      <hammiddlefinger/>
+      <hamseqend/>
+      <hamtwisting/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

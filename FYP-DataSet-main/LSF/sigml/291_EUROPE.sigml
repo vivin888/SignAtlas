@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="EUROPE">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamfinger2345/>
+      <hamthumbacrossmod/>
+      <hamfingerhookmod/>
+      <hamextfingeru/>
+      <hampalmd/>
+      <hamshouldertop/>
+      <hamlrat/>
+      <hamcirclei/>
+      <hamsmallmod/>
+      <hamclockr/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

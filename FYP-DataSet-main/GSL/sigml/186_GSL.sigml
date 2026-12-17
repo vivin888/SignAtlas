@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="ΔΙΚΑΣΤΗΡΙΟ">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamparbegin/>
+      <hamfinger2/>
+      <hamfingerhookmod/>
+      <hamthumbacrossmod/>
+      <hamextfingerdo/>
+      <hamextfingerol/>
+      <hampalmd/>
+      <hamplus/>
+      <hamflathand/>
+      <hamextfingerr/>
+      <hampalmd/>
+      <hamparend/>
+      <hamparbegin/>
+      <hamchest/>
+      <hamlrat/>
+      <hamplus/>
+      <hamlowerarm/>
+      <hampalm/>
+      <hamclose/>
+      <hamparend/>
+      <hamreplace/>
+      <hamextfingerl/>
+      <hampalmdl/>
+      <hamreplace/>
+      <hamextfingerdo/>
+      <hampalmd/>
+      <hamswinging/>
+      <hamlargemod/>
+      <hamrepeatfromstart/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="DECEMBRE">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hampinch12/>
+      <hammiddlefinger/>
+      <hamringfinger/>
+      <hampinky/>
+      <hamextfingeru/>
+      <hampalmul/>
+      <hamchin/>
+      <hamtouch/>
+      <hamparbegin/>
+      <hammovedl/>
+      <hamsmallmod/>
+      <hamparbegin/>
+      <hamreplace/>
+      <hamextfingeru/>
+      <hampalmu/>
+      <hamparend/>
+      <hamparend/>
+      <hamrepeatfromstart/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

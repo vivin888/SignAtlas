@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="DIRECTEUR">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamsymmlr/>
+      <hamfingerstraightmod/>
+      <hampinchall/>
+      <hamfingerstraightmod/>
+      <hamextfingerdl/>
+      <hampalmu/>
+      <hamparbegin/>
+      <hambelowstomach/>
+      <hamlrat/>
+      <hamseqbegin/>
+      <hamtouch/>
+      <hamfingerside/>
+      <hampinky/>
+      <hamseqend/>
+      <hamplus/>
+      <hamlrat/>
+      <hamstomach/>
+      <hamclose/>
+      <hamparend/>
+      <hamseqbegin/>
+      <hammoveo/>
+      <hamsmallmod/>
+      <hammovei/>
+      <hamsmallmod/>
+      <hamseqend/>
+      <hamrepeatfromstart/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

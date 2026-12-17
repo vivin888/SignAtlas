@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+*.tmp.mp4
+.venv/
+venv/
+# Keep raw gigabyte video dumps out of GitHub (host videos on Hugging Face Datasets or locally)
+# Uncomment below if you want to prevent accidentally committing huge .mp4 batches to GitHub:
+# FYP-DataSet-main/*/videos/*.mp4
+# FYP-DataSet-main/*/extra_videos/*.mp4
+# FYP-DataSet-main/*/reference_videos/*.mp4
+# FYP-DataSet-main/*/raw_sign_videos/

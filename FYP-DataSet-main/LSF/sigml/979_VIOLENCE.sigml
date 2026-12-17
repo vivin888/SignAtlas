@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="VIOLENCE">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamsymmlr/>
+      <hamalternatingmotion/>
+      <hamfinger2/>
+      <hamfingerbendmod/>
+      <hamthumbacrossmod/>
+      <hamextfingerul/>
+      <hampalmd/>
+      <hamchin/>
+      <hamseqbegin/>
+      <hamtouch/>
+      <hamfingermidjoint/>
+      <hamindexfinger/>
+      <hamseqend/>
+      <hamparbegin/>
+      <hamcirclel/>
+      <hamsmallmod/>
+      <hamparend/>
+      <hamrepeatfromstartseveral/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

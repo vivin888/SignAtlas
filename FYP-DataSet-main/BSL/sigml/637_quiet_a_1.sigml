@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="quiet(a)#1">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamsymmlr/>
+      <hampinch12open/>
+      <hamextfingeru/>
+      <hampalmdl/>
+      <hamparbegin/>
+      <hamfingertip/>
+      <hamindexfinger/>
+      <hamplus/>
+      <hamfingertip/>
+      <hamindexfinger/>
+      <hamparend/>
+      <hamtouch/>
+      <hamshoulders/>
+      <hammover/>
+      <hamarcd/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

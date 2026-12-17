@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="give(v)#3">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamsymmlr/>
+      <hamflathand/>
+      <hamthumboutmod/>
+      <hamextfingerol/>
+      <hampalmu/>
+      <hambetween/>
+      <hampalmul/>
+      <hamchest/>
+      <hamtouch/>
+      <hammoveo/>
+      <hamarcu/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

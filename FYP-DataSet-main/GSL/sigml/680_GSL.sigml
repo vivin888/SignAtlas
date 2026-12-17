@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="ΠΑΠΑΣ">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamfinger2345/>
+      <hamthumbopenmod/>
+      <hamextfingerul/>
+      <hampalmu/>
+      <hamunderchin/>
+      <hamparbegin/>
+      <hammovedo/>
+      <hamreplace/>
+      <hamfinger2345/>
+      <hamthumbopenmod/>
+      <hambetween/>
+      <hamfinger2345/>
+      <hamthumbopenmod/>
+      <hamfingerbendmod/>
+      <hamextfingerl/>
+      <hambetween/>
+      <hamextfingerul/>
+      <hamparend/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

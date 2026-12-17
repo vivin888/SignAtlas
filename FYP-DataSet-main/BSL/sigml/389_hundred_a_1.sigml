@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="hundred(a)#1">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamfinger2/>
+      <hamthumbacrossmod/>
+      <hamextfingeru/>
+      <hampalmu/>
+      <hamshouldertop/>
+      <hambetween/>
+      <hamcheek/>
+      <hamlrbeside/>
+      <hamparbegin/>
+      <hammoveil/>
+      <hamsmallmod/>
+      <hamarcr/>
+      <hamreplace/>
+      <hamextfingerl/>
+      <hampalmd/>
+      <hamunderchin/>
+      <hamtouch/>
+      <hamparend/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

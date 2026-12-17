@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="ticket(n)#1">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamsymmlr/>
+      <hamcee12/>
+      <hamextfingeru/>
+      <hampalmd/>
+      <hamtouch/>
+      <hamshoulders/>
+      <hammover/>
+      <hamsmallmod/>
+      <hamreplace/>
+      <hampinch12/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

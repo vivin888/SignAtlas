@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="SEL">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hampinch12open/>
+      <hamfingerstraightmod/>
+      <hamextfingero/>
+      <hampalmd/>
+      <hamreplace/>
+      <hamfinger2345/>
+      <hamthumbopenmod/>
+      <hamindexfinger/>
+      <hamdoublebent/>
+      <hamrepeatfromstart/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

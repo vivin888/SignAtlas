@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="wire(n)#2">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hampinch12open/>
+      <hamfingerhookmod/>
+      <hampinky/>
+      <hamextfingeru/>
+      <hampalmu/>
+      <hamplus/>
+      <hampinch12/>
+      <hamfingerstraightmod/>
+      <hamextfingerul/>
+      <hampalml/>
+      <hamfingertip/>
+      <hamringfinger/>
+      <hammoved/>
+      <hamclose/>
+      <hamreplace/>
+      <hampinch12/>
+      <hamfingerstraightmod/>
+      <hamextfingerul/>
+      <hampalml/>
+      <hamfingertip/>
+      <hamringfinger/>
+      <hammoveu/>
+      <hamclose/>
+      <hamrepeatcontinue/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

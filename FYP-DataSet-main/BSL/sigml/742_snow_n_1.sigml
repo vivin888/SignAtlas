@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="snow(n)#1">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamsymmpar/>
+      <hamfinger2345/>
+      <hamthumboutmod/>
+      <hamextfingeruo/>
+      <hampalmd/>
+      <hamhead/>
+      <hammoved/>
+      <hamwavy/>
+      <hamfingerplay/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

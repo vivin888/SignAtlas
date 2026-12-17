@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="ΓΑΛΑ">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamsymmlr/>
+      <hamlargemod/>
+      <hamalternatingmotion/>
+      <hamfinger2345/>
+      <hamthumbopenmod/>
+      <hamfingerbendmod/>
+      <hamextfingero/>
+      <hampalml/>
+      <hamshoulders/>
+      <hambetween/>
+      <hamchest/>
+      <hamfusionbegin/>
+      <hammoved/>
+      <hamsmallmod/>
+      <hamfast/>
+      <hammoveu/>
+      <hamfast/>
+      <hamreplace/>
+      <hamfist/>
+      <hamthumbacrossmod/>
+      <hamfast/>
+      <hamfusionend/>
+      <hamrepeatfromstartseveral/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

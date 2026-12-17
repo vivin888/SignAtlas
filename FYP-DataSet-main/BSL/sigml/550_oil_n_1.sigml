@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="oil(n)#1">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamfinger23spread/>
+      <hamfingerstraightmod/>
+      <hamthumbopenmod/>
+      <hamextfingerol/>
+      <hampalmu/>
+      <hamparbegin/>
+      <hammoved/>
+      <hamsmallmod/>
+      <hamreplace/>
+      <hampinch12/>
+      <hamfingerstraightmod/>
+      <hamindexfinger/>
+      <hammiddlefinger/>
+      <hamparend/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

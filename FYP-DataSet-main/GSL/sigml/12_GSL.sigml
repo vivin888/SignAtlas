@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="ΘΑΥΜΑΖΩ">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamsymmlr/>
+      <hamfist/>
+      <hamthumbacrossmod/>
+      <hamextfingeru/>
+      <hampalml/>
+      <hamchest/>
+      <hamlrat/>
+      <hamtouch/>
+      <hamparbegin/>
+      <hammoveuo/>
+      <hamreplace/>
+      <hamfinger2/>
+      <hamthumboutmod/>
+      <hampalmd/>
+      <hamforehead/>
+      <hamlrbeside/>
+      <hamclose/>
+      <hamparend/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>

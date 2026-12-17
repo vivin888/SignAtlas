@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sigml>
+  <hns_sign gloss="talk(v)#2">
+    <hamnosys_nonmanual>
+    </hamnosys_nonmanual>
+    <hamnosys_manual>
+      <hamfinger23spread/>
+      <hamthumboutmod/>
+      <hamextfingeru/>
+      <hampalmd/>
+      <hamlips/>
+      <hamtouch/>
+      <hamparbegin/>
+      <hammoveor/>
+      <hamreplace/>
+      <hampinchall/>
+      <hamthumbacrossmod/>
+      <hamfingerstraightmod/>
+      <hamextfingero/>
+      <hambetween/>
+      <hamextfingeru/>
+      <hampalmd/>
+      <hamparend/>
+      <hamrepeatfromstart/>
+    </hamnosys_manual>
+  </hns_sign>
+</sigml>
