@@ -74,19 +74,20 @@ _CWA_LOCK = threading.Lock()
 
 
 def ensure_browser_playable_video(full_path):
-    """If an .mp4 uses FMP4/mp4v (unplayable in Chrome/Edge), transcode once to H.264 & cache."""
-    if not FFMPEG_EXE or not full_path.lower().endswith(".mp4"):
+    """If an .mp4/.mov uses FMP4/mp4v or QuickTime container (unplayable in Chrome/Edge), transcode once to H.264 & cache."""
+    if not FFMPEG_EXE or not full_path.lower().endswith((".mp4", ".mov")):
         return full_path
     if os.path.getsize(full_path) == 0:
         return full_path
 
-    # Quick codec sniff via OpenCV (<3ms)
-    cap = cv2.VideoCapture(full_path)
-    fourcc = int(cap.get(cv2.CAP_PROP_FOURCC)) if cap.isOpened() else 0
-    cap.release()
-    codec = "".join(chr((fourcc >> (8 * i)) & 0xFF) for i in range(4)).lower()
-    if codec in {"avc1", "h264", "x264", "h265", "hev1", "vp09", "vp08", "av01"}:
-        return full_path
+    # Always transcode .mov to browser-friendly H.264 .mp4; for .mp4 sniff codec via OpenCV (<3ms)
+    if full_path.lower().endswith(".mp4"):
+        cap = cv2.VideoCapture(full_path)
+        fourcc = int(cap.get(cv2.CAP_PROP_FOURCC)) if cap.isOpened() else 0
+        cap.release()
+        codec = "".join(chr((fourcc >> (8 * i)) & 0xFF) for i in range(4)).lower()
+        if codec in {"avc1", "h264", "x264", "h265", "hev1", "vp09", "vp08", "av01"}:
+            return full_path
 
     key = hashlib.md5(f"{full_path}:{os.path.getmtime(full_path)}".encode("utf-8")).hexdigest()
     cached = os.path.join(H264_CACHE_DIR, f"{key}.mp4")
@@ -882,7 +883,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
       <div class="brand-logo">SA</div>
       <div class="brand-text">
         <strong>SignAtlas</strong>
-        <small>FYP-DataSet-main · 6-Language HamNoSys Explorer &amp; Simulator</small>
+        <small>FYP-DataSet-main · 5-Language HamNoSys Explorer &amp; Simulator</small>
       </div>
     </div>
 
@@ -915,7 +916,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
         <label>Language (Multi-Select)</label>
         <div class="ms-wrap" id="langMs">
           <button type="button" class="ms-btn" onclick="toggleMs('langMs')">
-            <span class="ms-btn-label" id="langMsLabel">All 6 Languages</span><span>▾</span>
+            <span class="ms-btn-label" id="langMsLabel">All 5 Languages</span><span>▾</span>
           </button>
           <div class="ms-menu" id="langMsMenu">
             <div class="ms-menu-head">
@@ -927,7 +928,6 @@ HTML_PAGE = r"""<!DOCTYPE html>
             <label class="ms-opt"><input type="checkbox" class="langCb" value="DGS" /> DGS — German</label>
             <label class="ms-opt"><input type="checkbox" class="langCb" value="GSL" /> GSL — Greek</label>
             <label class="ms-opt"><input type="checkbox" class="langCb" value="LSF" /> LSF — French</label>
-            <label class="ms-opt"><input type="checkbox" class="langCb" value="ASL_WLASL" /> ASL — American</label>
           </div>
         </div>
       </div>
@@ -1203,9 +1203,13 @@ function clearMs(kind) {
 function updateLangLabel() {
   const vals = getChecked('langCb');
   const lbl = document.getElementById('langMsLabel');
-  if (!vals.length) lbl.textContent = 'All 6 Languages';
-  else if (vals.length <= 3) lbl.textContent = vals.map(v => v === 'ASL_WLASL' ? 'ASL' : v).join(', ');
+  if (!vals.length) lbl.textContent = 'All 5 Languages';
+  else if (vals.length <= 3) lbl.textContent = vals.join(', ');
   else lbl.textContent = `${vals.length} Languages Selected`;
+}
+
+function encodeRelPath(p) {
+  return String(p || '').split('/').map(encodeURIComponent).join('/');
 }
 
 function updateTagLabel() {
@@ -1358,7 +1362,7 @@ async function runSearch() {
           modPreview = [hs, ef ? 'dir:' + ef : '', palm ? 'palm:' + palm : ''].filter(Boolean).join(' · ') || 'unlabeled';
         }
         html += `<article class="card ${isSel ? 'selected' : ''}">
-          <video controls muted loop preload="metadata" src="/video/${encodeURI(it.relative_path)}"></video>
+          <video controls muted loop preload="metadata" src="/video/${encodeRelPath(it.relative_path)}"></video>
           <div class="card-body">
             <div class="tags">
               <span class="tag t-lang">${esc(lg)}</span>
@@ -1517,7 +1521,7 @@ async function assignSlot(slotIdx, it) {
   document.getElementById(`slot${p}Title`).textContent = it.standardized_name;
   document.getElementById(`slot${p}Lang`).textContent = it.language;
   const vid = document.getElementById(`slot${p}Video`);
-  vid.src = '/video/' + encodeURI(it.relative_path);
+  vid.src = '/video/' + encodeRelPath(it.relative_path);
   vid.load();
 
   slotSigmlText[slotIdx] = '';
@@ -1823,14 +1827,7 @@ class ExplorerHandler(BaseHTTPRequestHandler):
             rel = path[len("/video/"):]
             full = self._safe_dataset_file(rel)
             if not full:
-                vid_base = os.environ.get("VIDEO_BASE_URL", "").rstrip("/")
-                if vid_base:
-                    target = f"{vid_base}/{urllib.parse.quote(urllib.parse.unquote(rel).lstrip('/'), safe='/')}"
-                    self.send_response(302)
-                    self.send_header("Location", target)
-                    self.end_headers()
-                    return
-                self.send_error(404, "Video not found (place videos in FYP-DataSet-main/ or set VIDEO_BASE_URL)")
+                self.send_error(404, f"Video not found: {rel}")
                 return
             playable_path = ensure_browser_playable_video(full)
             ctype = mimetypes.guess_type(playable_path)[0] or "video/mp4"

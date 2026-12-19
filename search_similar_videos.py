@@ -7,12 +7,11 @@ Groups semantically equivalent videos across:
   - DGS (German Sign Language — extra_videos, reference_videos, and SignDict videos)
   - GSL (Greek Sign Language)
   - LSF (French Sign Language)
-  - ASL_WLASL (American Sign Language)
 
 Supports filtering by ANY combination of:
   - Word / number / alias (e.g. '1', 'one', '1 or one', 'accept', 'water')
   - Handedness (--handed one | two | two_sym | two_asym)
-  - Language (--lang ISL BSL DGS GSL LSF ASL_WLASL)
+  - Language (--lang ISL BSL DGS GSL LSF)
   - Palm Orientation (--palm hampalml | hampalmu | ... | l | ul | u | ur | r | dr | d | dl)
   - Palm Behavior (--behavior steady | rotating | between | compound)
   - Contact (--contact touch | close | free)
@@ -695,57 +694,7 @@ def build_index():
                 **sig,
             })
 
-    # Link ASL_WLASL on-disk matched videos (96 videos across 46 glosses)
-    asl_meta_path = os.path.join(DATASET_DIR, "ASL_WLASL", "wlasl_landmark_dataset", "metadata.csv")
-    asl_vids_on_disk = set(os.listdir(os.path.join(DATASET_DIR, "ASL_WLASL", "videos")))
-    if os.path.exists(asl_meta_path):
-        for r in csv.DictReader(open(asl_meta_path, encoding="utf-8")):
-            vf = f"{r['video_id'].strip()}.mp4"
-            if vf not in asl_vids_on_disk:
-                continue
-            rel_p = f"ASL_WLASL/videos/{vf}"
-            gslug = normalize_slug(r["gloss"])
-            gcanon = alias_to_canonical.get(gslug, gslug)
-            targets = alias_lookup.get(gcanon) or {get_or_create_group(gcanon, display_word=r["gloss"])[1]}
-            th = r["two_handed"].strip()
-            if th == "hamsymmlr":
-                handed, hgroup = "two_handed_symmetric", "two_handed"
-            elif th == "hamplus":
-                handed, hgroup = "two_handed_asymmetric", "two_handed"
-            else:
-                handed, hgroup = "one_handed", "one_handed"
-            loc = r["location"].strip()
-            zone = "head_face" if loc in HEAD_LOCS else ("torso" if loc in TORSO_LOCS else "neutral_space")
-            ct = r["contact"].strip()
-            contact = "touch" if ct == "hamtouch" else ("close" if ct == "hamclose" else "free_space")
-            mv = r["movement"].strip()
-            motion = "static_hold" if mv == "none" else ("circular" if "circle" in mv else ("wrist_or_finger" if mv in {"hamtwisting", "hamnodding"} else "linear"))
-            health = annotate_file_health("ASL_WLASL", rel_p)
-            for canon in sorted(targets):
-                groups[canon]["videos_by_language"]["ASL_WLASL"].append({
-                    "language": "ASL_WLASL",
-                    "canonical_name": canon,
-                    "video_file": vf,
-                    "relative_path": rel_p,
-                    "sigml_file": None,
-                    "sigml_rel_path": None,
-                    "native_gloss": r["gloss"],
-                    "standardized_name": f"{canon}__ASL_WLASL__{vf}",
-                    **health,
-                    "has_sigml": False,
-                    "palm_orientation": r["palm_ori"].strip(),
-                    "palm_seq": [r["palm_ori"].strip()],
-                    "palm_behavior": "steady_single",
-                    "handshape": r["handshape"].strip(),
-                    "ext_finger": r["ext_finger"].strip(),
-                    "two_handed": handed,
-                    "hand_group": hgroup,
-                    "motion_type": motion,
-                    "contact_type": contact,
-                    "body_zone": zone,
-                })
-
-    LANG_ORDER = ["ISL", "BSL", "DGS", "GSL", "LSF", "ASL_WLASL"]
+    LANG_ORDER = ["ISL", "BSL", "DGS", "GSL", "LSF"]
     FIVE_CORE = ["ISL", "BSL", "DGS", "GSL", "LSF"]
 
     final_groups = {}
@@ -1074,10 +1023,10 @@ def print_filtered_result(res, max_groups=15):
 def main():
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
-    parser = argparse.ArgumentParser(description="Search & multi-filter sign videos across ISL, BSL, DGS, GSL, LSF, ASL_WLASL.")
+    parser = argparse.ArgumentParser(description="Search & multi-filter sign videos across ISL, BSL, DGS, GSL, LSF.")
     parser.add_argument("query", nargs="?", default=None, help="Word or number (e.g. '1', 'one', 'accept'). Omit to filter entire dataset.")
     parser.add_argument("--handed", choices=["all", "one", "two", "two_sym", "two_asym"], default="all", help="Filter by handedness")
-    parser.add_argument("--lang", nargs="+", help="Filter by languages (e.g. --lang ISL BSL DGS GSL LSF ASL_WLASL)")
+    parser.add_argument("--lang", nargs="+", help="Filter by languages (e.g. --lang ISL BSL DGS GSL LSF)")
     parser.add_argument("--module", choices=["all"] + MODULE_KEYS, default="all", help="Filter by HamNoSys module")
     parser.add_argument("--module-tag", default="all", help="Filter by exact tag strictly belonging to --module")
     parser.add_argument("--handshape", default="all", help="Filter by base handshape (e.g. flathand, fist, finger2, ceeall, pinch12)")

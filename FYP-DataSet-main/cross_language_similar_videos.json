@@ -1,6 +1,6 @@
 {
   "naming_convention": "<Word>_<LANG>.<ext> (e.g. One_ISL.mp4, One_BSL.mp4, One_DGS.mp4, One_GSL.mp4, One_LSF.mp4)",
-  "total_concept_groups": 1426,
+  "total_concept_groups": 1420,
   "groups_spanning_all_5_core_languages": 289,
   "groups_spanning_4_plus_core_languages": 916,
   "groups_spanning_2_plus_core_languages": 1021,
@@ -7237,8 +7237,7 @@
         "all"
       ],
       "languages_present": [
-        "ISL",
-        "ASL_WLASL"
+        "ISL"
       ],
       "videos_by_language": {
         "ISL": [
@@ -7288,323 +7287,13 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "all",
-            "video_file": "01991.mp4",
-            "relative_path": "ASL_WLASL/videos/01991.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "all",
-            "standardized_name": "All_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "circular",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "all",
-            "video_file": "02003.mp4",
-            "relative_path": "ASL_WLASL/videos/02003.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "all",
-            "standardized_name": "All_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "circular",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "all",
-            "video_file": "01992.mp4",
-            "relative_path": "ASL_WLASL/videos/01992.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "all",
-            "standardized_name": "All_ASL_3.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "circular",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "all",
-            "video_file": "01987.mp4",
-            "relative_path": "ASL_WLASL/videos/01987.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "all",
-            "standardized_name": "All_ASL_4.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "circular",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "all",
-            "video_file": "69206.mp4",
-            "relative_path": "ASL_WLASL/videos/69206.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "all",
-            "standardized_name": "All_ASL_5.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "circular",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "all",
-            "video_file": "01986.mp4",
-            "relative_path": "ASL_WLASL/videos/01986.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "all",
-            "standardized_name": "All_ASL_6.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "circular",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "all",
-            "video_file": "01988.mp4",
-            "relative_path": "ASL_WLASL/videos/01988.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "all",
-            "standardized_name": "All_ASL_7.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "circular",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
         "ISL"
       ],
       "num_core_5_languages": 1,
-      "total_videos": 8
+      "total_videos": 1
     },
     "allah": {
       "canonical_name": "allah",
@@ -11242,8 +10931,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -11539,96 +11227,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "apple",
-            "video_file": "69213.mp4",
-            "relative_path": "ASL_WLASL/videos/69213.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "apple",
-            "standardized_name": "Apple_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfingerstraightmod",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamfingerstraightmod"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:wrist_or_finger"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "apple",
-            "video_file": "02999.mp4",
-            "relative_path": "ASL_WLASL/videos/02999.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "apple",
-            "standardized_name": "Apple_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfingerstraightmod",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamfingerstraightmod"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:wrist_or_finger"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -11639,7 +11237,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 8
+      "total_videos": 6
     },
     "apple_output": {
       "canonical_name": "apple_output",
@@ -21554,8 +21152,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "BSL": [
@@ -21764,96 +21361,6 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "bed",
-            "video_file": "05631.mp4",
-            "relative_path": "ASL_WLASL/videos/05631.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "bed",
-            "standardized_name": "Bed_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "static_hold",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:static_hold"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "bed",
-            "video_file": "05633.mp4",
-            "relative_path": "ASL_WLASL/videos/05633.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "bed",
-            "standardized_name": "Bed_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "static_hold",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:static_hold"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -21863,7 +21370,7 @@
         "LSF"
       ],
       "num_core_5_languages": 4,
-      "total_videos": 6
+      "total_videos": 4
     },
     "beer": {
       "canonical_name": "beer",
@@ -22133,8 +21640,7 @@
         "before"
       ],
       "languages_present": [
-        "ISL",
-        "ASL_WLASL"
+        "ISL"
       ],
       "videos_by_language": {
         "ISL": [
@@ -22185,147 +21691,13 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "before",
-            "video_file": "05728.mp4",
-            "relative_path": "ASL_WLASL/videos/05728.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "before",
-            "standardized_name": "Before_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "two_handed_asymmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_asymmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "before",
-            "video_file": "05730.mp4",
-            "relative_path": "ASL_WLASL/videos/05730.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "before",
-            "standardized_name": "Before_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "two_handed_asymmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_asymmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "before",
-            "video_file": "05729.mp4",
-            "relative_path": "ASL_WLASL/videos/05729.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "before",
-            "standardized_name": "Before_ASL_3.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "two_handed_asymmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_asymmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
         "ISL"
       ],
       "num_core_5_languages": 1,
-      "total_videos": 4
+      "total_videos": 1
     },
     "beg": {
       "canonical_name": "beg",
@@ -25716,8 +25088,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -25977,96 +25348,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "bird",
-            "video_file": "06334.mp4",
-            "relative_path": "ASL_WLASL/videos/06334.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "bird",
-            "standardized_name": "Bird_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hampinch12",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hampinch12"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:wrist_or_finger"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "bird",
-            "video_file": "06333.mp4",
-            "relative_path": "ASL_WLASL/videos/06333.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "bird",
-            "standardized_name": "Bird_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hampinch12",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hampinch12"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:wrist_or_finger"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -26077,7 +25358,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 7
+      "total_videos": 5
     },
     "birthday": {
       "canonical_name": "birthday",
@@ -26575,8 +25856,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -26826,140 +26106,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "black",
-            "video_file": "69236.mp4",
-            "relative_path": "ASL_WLASL/videos/69236.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "black",
-            "standardized_name": "Black_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamfinger2"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:linear"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "black",
-            "video_file": "06473.mp4",
-            "relative_path": "ASL_WLASL/videos/06473.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "black",
-            "standardized_name": "Black_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamfinger2"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:linear"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "black",
-            "video_file": "06472.mp4",
-            "relative_path": "ASL_WLASL/videos/06472.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "black",
-            "standardized_name": "Black_ASL_3.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamfinger2"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:linear"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -26970,7 +26116,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 8
+      "total_videos": 5
     },
     "black_board": {
       "canonical_name": "black_board",
@@ -27574,8 +26720,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -27864,96 +27009,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "blue",
-            "video_file": "69238.mp4",
-            "relative_path": "ASL_WLASL/videos/69238.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "blue",
-            "standardized_name": "Blue_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [
-                "motion:wrist_or_finger"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "blue",
-            "video_file": "06835.mp4",
-            "relative_path": "ASL_WLASL/videos/06835.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "blue",
-            "standardized_name": "Blue_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [
-                "motion:wrist_or_finger"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -27964,7 +27019,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 8
+      "total_videos": 6
     },
     "boat": {
       "canonical_name": "boat",
@@ -29134,8 +28189,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -29427,96 +28481,6 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "book",
-            "video_file": "07069.mp4",
-            "relative_path": "ASL_WLASL/videos/07069.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "book",
-            "standardized_name": "Book_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "touch",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "book",
-            "video_file": "07068.mp4",
-            "relative_path": "ASL_WLASL/videos/07068.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "book",
-            "standardized_name": "Book_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "touch",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -29527,7 +28491,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 8
+      "total_videos": 6
     },
     "border": {
       "canonical_name": "border",
@@ -36729,8 +35693,7 @@
         "can"
       ],
       "languages_present": [
-        "ISL",
-        "ASL_WLASL"
+        "ISL"
       ],
       "videos_by_language": {
         "ISL": [
@@ -36777,147 +35740,13 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "can",
-            "video_file": "69257.mp4",
-            "relative_path": "ASL_WLASL/videos/69257.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "can",
-            "standardized_name": "Can_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfist",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfist"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "can",
-            "video_file": "08935.mp4",
-            "relative_path": "ASL_WLASL/videos/08935.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "can",
-            "standardized_name": "Can_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfist",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfist"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "can",
-            "video_file": "08936.mp4",
-            "relative_path": "ASL_WLASL/videos/08936.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "can",
-            "standardized_name": "Can_ASL_3.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfist",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfist"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
         "ISL"
       ],
       "num_core_5_languages": 1,
-      "total_videos": 4
+      "total_videos": 1
     },
     "cancel": {
       "canonical_name": "cancel",
@@ -37162,112 +35991,6 @@
       ],
       "num_core_5_languages": 4,
       "total_videos": 4
-    },
-    "candy": {
-      "canonical_name": "candy",
-      "display_title": "candy",
-      "dictasign_concept_ids": [],
-      "aliases": [
-        "candy"
-      ],
-      "languages_present": [
-        "ASL_WLASL"
-      ],
-      "videos_by_language": {
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "candy",
-            "video_file": "08917.mp4",
-            "relative_path": "ASL_WLASL/videos/08917.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "candy",
-            "standardized_name": "Candy_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamfinger2"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:wrist_or_finger"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "candy",
-            "video_file": "08918.mp4",
-            "relative_path": "ASL_WLASL/videos/08918.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "candy",
-            "standardized_name": "Candy_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamfinger2"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:wrist_or_finger"
-              ],
-              "movement_two_hand": []
-            }
-          }
-        ]
-      },
-      "core_5_languages_present": [],
-      "num_core_5_languages": 0,
-      "total_videos": 2
     },
     "capable": {
       "canonical_name": "capable",
@@ -40927,8 +39650,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -41178,140 +39900,6 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "chair",
-            "video_file": "09850.mp4",
-            "relative_path": "ASL_WLASL/videos/09850.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "chair",
-            "standardized_name": "Chair_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger23",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfinger23"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "chair",
-            "video_file": "09849.mp4",
-            "relative_path": "ASL_WLASL/videos/09849.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "chair",
-            "standardized_name": "Chair_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger23",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfinger23"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "chair",
-            "video_file": "09848.mp4",
-            "relative_path": "ASL_WLASL/videos/09848.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "chair",
-            "standardized_name": "Chair_ASL_3.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger23",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfinger23"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -41322,7 +39910,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 8
+      "total_videos": 5
     },
     "chairman": {
       "canonical_name": "chairman",
@@ -41631,8 +40219,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "BSL": [
@@ -41854,96 +40441,6 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "change",
-            "video_file": "09954.mp4",
-            "relative_path": "ASL_WLASL/videos/09954.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "change",
-            "standardized_name": "Change_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfist",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfist"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "change",
-            "video_file": "09956.mp4",
-            "relative_path": "ASL_WLASL/videos/09956.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "change",
-            "standardized_name": "Change_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfist",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfist"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -41953,7 +40450,7 @@
         "LSF"
       ],
       "num_core_5_languages": 4,
-      "total_videos": 6
+      "total_videos": 4
     },
     "character": {
       "canonical_name": "character",
@@ -48214,8 +46711,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "BSL": [
@@ -48436,96 +46932,6 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "clothes",
-            "video_file": "11309.mp4",
-            "relative_path": "ASL_WLASL/videos/11309.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "clothes",
-            "standardized_name": "Clothes_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "touch",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "clothes",
-            "video_file": "11310.mp4",
-            "relative_path": "ASL_WLASL/videos/11310.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "clothes",
-            "standardized_name": "Clothes_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "touch",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -48535,7 +46941,7 @@
         "LSF"
       ],
       "num_core_5_languages": 4,
-      "total_videos": 6
+      "total_videos": 4
     },
     "clown": {
       "canonical_name": "clown",
@@ -52865,8 +51271,7 @@
         "computer"
       ],
       "languages_present": [
-        "ISL",
-        "ASL_WLASL"
+        "ISL"
       ],
       "videos_by_language": {
         "ISL": [
@@ -52918,103 +51323,13 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "computer",
-            "video_file": "12314.mp4",
-            "relative_path": "ASL_WLASL/videos/12314.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "computer",
-            "standardized_name": "Computer_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamcee12",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "circular",
-            "contact_type": "free_space",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamcee12"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "computer",
-            "video_file": "12316.mp4",
-            "relative_path": "ASL_WLASL/videos/12316.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "computer",
-            "standardized_name": "Computer_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamcee12",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "circular",
-            "contact_type": "free_space",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamcee12"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
         "ISL"
       ],
       "num_core_5_languages": 1,
-      "total_videos": 3
+      "total_videos": 1
     },
     "comunication": {
       "canonical_name": "comunication",
@@ -54382,156 +52697,6 @@
       ],
       "num_core_5_languages": 5,
       "total_videos": 6
-    },
-    "cool": {
-      "canonical_name": "cool",
-      "display_title": "cool",
-      "dictasign_concept_ids": [],
-      "aliases": [
-        "cool"
-      ],
-      "languages_present": [
-        "ASL_WLASL"
-      ],
-      "videos_by_language": {
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "cool",
-            "video_file": "13197.mp4",
-            "relative_path": "ASL_WLASL/videos/13197.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "cool",
-            "standardized_name": "Cool_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "cool",
-            "video_file": "13200.mp4",
-            "relative_path": "ASL_WLASL/videos/13200.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "cool",
-            "standardized_name": "Cool_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "cool",
-            "video_file": "13198.mp4",
-            "relative_path": "ASL_WLASL/videos/13198.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "cool",
-            "standardized_name": "Cool_ASL_3.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
-        ]
-      },
-      "core_5_languages_present": [],
-      "num_core_5_languages": 0,
-      "total_videos": 3
     },
     "coolie": {
       "canonical_name": "coolie",
@@ -56639,112 +54804,6 @@
       ],
       "num_core_5_languages": 3,
       "total_videos": 3
-    },
-    "cousin": {
-      "canonical_name": "cousin",
-      "display_title": "cousin",
-      "dictasign_concept_ids": [],
-      "aliases": [
-        "cousin"
-      ],
-      "languages_present": [
-        "ASL_WLASL"
-      ],
-      "videos_by_language": {
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "cousin",
-            "video_file": "13631.mp4",
-            "relative_path": "ASL_WLASL/videos/13631.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "cousin",
-            "standardized_name": "Cousin_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamcee12",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "free_space",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamcee12"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:wrist_or_finger"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "cousin",
-            "video_file": "13632.mp4",
-            "relative_path": "ASL_WLASL/videos/13632.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "cousin",
-            "standardized_name": "Cousin_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamcee12",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "free_space",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamcee12"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:wrist_or_finger"
-              ],
-              "movement_two_hand": []
-            }
-          }
-        ]
-      },
-      "core_5_languages_present": [],
-      "num_core_5_languages": 0,
-      "total_videos": 2
     },
     "cover": {
       "canonical_name": "cover",
@@ -62841,8 +60900,7 @@
         "deaf"
       ],
       "languages_present": [
-        "ISL",
-        "ASL_WLASL"
+        "ISL"
       ],
       "videos_by_language": {
         "ISL": [
@@ -62890,147 +60948,13 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "deaf",
-            "video_file": "14883.mp4",
-            "relative_path": "ASL_WLASL/videos/14883.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "deaf",
-            "standardized_name": "Deaf_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "static_hold",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamfinger2"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:static_hold"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "deaf",
-            "video_file": "14885.mp4",
-            "relative_path": "ASL_WLASL/videos/14885.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "deaf",
-            "standardized_name": "Deaf_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "static_hold",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamfinger2"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:static_hold"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "deaf",
-            "video_file": "14884.mp4",
-            "relative_path": "ASL_WLASL/videos/14884.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "deaf",
-            "standardized_name": "Deaf_ASL_3.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "static_hold",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamfinger2"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:static_hold"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
         "ISL"
       ],
       "num_core_5_languages": 1,
-      "total_videos": 4
+      "total_videos": 1
     },
     "death": {
       "canonical_name": "death",
@@ -70193,8 +68117,7 @@
       "languages_present": [
         "BSL",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "BSL": [
@@ -70353,96 +68276,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "dog",
-            "video_file": "17084.mp4",
-            "relative_path": "ASL_WLASL/videos/17084.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "dog",
-            "standardized_name": "Dog_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfingerstraightmod",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfingerstraightmod"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [
-                "motion:wrist_or_finger"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "dog",
-            "video_file": "17086.mp4",
-            "relative_path": "ASL_WLASL/videos/17086.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "dog",
-            "standardized_name": "Dog_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfingerstraightmod",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfingerstraightmod"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [
-                "motion:wrist_or_finger"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -70451,7 +68284,7 @@
         "LSF"
       ],
       "num_core_5_languages": 3,
-      "total_videos": 5
+      "total_videos": 3
     },
     "door": {
       "canonical_name": "door",
@@ -71655,8 +69488,7 @@
       "languages_present": [
         "BSL",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "BSL": [
@@ -71806,96 +69638,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "drink",
-            "video_file": "17710.mp4",
-            "relative_path": "ASL_WLASL/videos/17710.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "drink",
-            "standardized_name": "Drink_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamcee12",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "linear",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamcee12"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:linear"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "drink",
-            "video_file": "69302.mp4",
-            "relative_path": "ASL_WLASL/videos/69302.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "drink",
-            "standardized_name": "Drink_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamcee12",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "linear",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamcee12"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:linear"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -71904,7 +69646,7 @@
         "LSF"
       ],
       "num_core_5_languages": 3,
-      "total_videos": 5
+      "total_videos": 3
     },
     "drive": {
       "canonical_name": "drive",
@@ -86516,8 +84258,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "BSL": [
@@ -86768,96 +84509,6 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "family",
-            "video_file": "20982.mp4",
-            "relative_path": "ASL_WLASL/videos/20982.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "family",
-            "standardized_name": "Family_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "circular",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfinger2"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "family",
-            "video_file": "69316.mp4",
-            "relative_path": "ASL_WLASL/videos/69316.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "family",
-            "standardized_name": "Family_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "circular",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfinger2"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -86867,7 +84518,7 @@
         "LSF"
       ],
       "num_core_5_languages": 4,
-      "total_videos": 7
+      "total_videos": 5
     },
     "famous": {
       "canonical_name": "famous",
@@ -91345,112 +88996,6 @@
       "num_core_5_languages": 4,
       "total_videos": 4
     },
-    "fine": {
-      "canonical_name": "fine",
-      "display_title": "fine",
-      "dictasign_concept_ids": [],
-      "aliases": [
-        "fine"
-      ],
-      "languages_present": [
-        "ASL_WLASL"
-      ],
-      "videos_by_language": {
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "fine",
-            "video_file": "21870.mp4",
-            "relative_path": "ASL_WLASL/videos/21870.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "fine",
-            "standardized_name": "Fine_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "static_hold",
-            "contact_type": "touch",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [
-                "motion:static_hold"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "fine",
-            "video_file": "21871.mp4",
-            "relative_path": "ASL_WLASL/videos/21871.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "fine",
-            "standardized_name": "Fine_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "static_hold",
-            "contact_type": "touch",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [
-                "motion:static_hold"
-              ],
-              "movement_two_hand": []
-            }
-          }
-        ]
-      },
-      "core_5_languages_present": [],
-      "num_core_5_languages": 0,
-      "total_videos": 2
-    },
     "finger": {
       "canonical_name": "finger",
       "display_title": "finger",
@@ -91690,8 +89235,7 @@
         "finish"
       ],
       "languages_present": [
-        "ISL",
-        "ASL_WLASL"
+        "ISL"
       ],
       "videos_by_language": {
         "ISL": [
@@ -91745,103 +89289,13 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "finish",
-            "video_file": "21943.mp4",
-            "relative_path": "ASL_WLASL/videos/21943.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "finish",
-            "standardized_name": "Finish_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "finish",
-            "video_file": "21944.mp4",
-            "relative_path": "ASL_WLASL/videos/21944.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "finish",
-            "standardized_name": "Finish_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
         "ISL"
       ],
       "num_core_5_languages": 1,
-      "total_videos": 3
+      "total_videos": 1
     },
     "first": {
       "canonical_name": "first",
@@ -92121,8 +89575,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "BSL": [
@@ -92356,96 +89809,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "fish",
-            "video_file": "22116.mp4",
-            "relative_path": "ASL_WLASL/videos/22116.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "fish",
-            "standardized_name": "Fish_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [
-                "motion:wrist_or_finger"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "fish",
-            "video_file": "69325.mp4",
-            "relative_path": "ASL_WLASL/videos/69325.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "fish",
-            "standardized_name": "Fish_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [
-                "motion:wrist_or_finger"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -92455,7 +89818,7 @@
         "LSF"
       ],
       "num_core_5_languages": 4,
-      "total_videos": 7
+      "total_videos": 5
     },
     "five": {
       "canonical_name": "five",
@@ -104388,8 +101751,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -104655,140 +102017,6 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "go",
-            "video_file": "69345.mp4",
-            "relative_path": "ASL_WLASL/videos/69345.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "go",
-            "standardized_name": "Go_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfinger2"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "go",
-            "video_file": "24941.mp4",
-            "relative_path": "ASL_WLASL/videos/24941.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "go",
-            "standardized_name": "Go_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfinger2"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "go",
-            "video_file": "24946.mp4",
-            "relative_path": "ASL_WLASL/videos/24946.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "go",
-            "standardized_name": "Go_ASL_3.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfinger2"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -104799,7 +102027,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 8
+      "total_videos": 5
     },
     "god": {
       "canonical_name": "god",
@@ -114552,8 +111780,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "BSL": [
@@ -114764,52 +111991,6 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "help",
-            "video_file": "27207.mp4",
-            "relative_path": "ASL_WLASL/videos/27207.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "help",
-            "standardized_name": "Help_ASL.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfist",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_asymmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "touch",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamfist"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_asymmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -114819,7 +112000,7 @@
         "LSF"
       ],
       "num_core_5_languages": 4,
-      "total_videos": 5
+      "total_videos": 4
     },
     "hen": {
       "canonical_name": "hen",
@@ -117318,8 +114499,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -117559,96 +114739,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "hot",
-            "video_file": "28110.mp4",
-            "relative_path": "ASL_WLASL/videos/28110.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "hot",
-            "standardized_name": "Hot_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamceeopen",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamceeopen"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:linear"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "hot",
-            "video_file": "28111.mp4",
-            "relative_path": "ASL_WLASL/videos/28111.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "hot",
-            "standardized_name": "Hot_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamceeopen",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamceeopen"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:linear"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -117659,7 +114749,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 7
+      "total_videos": 5
     },
     "hour": {
       "canonical_name": "hour",
@@ -132940,8 +130030,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "BSL": [
@@ -133155,140 +130244,6 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "language",
-            "video_file": "32156.mp4",
-            "relative_path": "ASL_WLASL/videos/32156.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "language",
-            "standardized_name": "Language_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "language",
-            "video_file": "32157.mp4",
-            "relative_path": "ASL_WLASL/videos/32157.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "language",
-            "standardized_name": "Language_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "language",
-            "video_file": "32158.mp4",
-            "relative_path": "ASL_WLASL/videos/32158.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "language",
-            "standardized_name": "Language_ASL_3.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -133298,7 +130253,7 @@
         "LSF"
       ],
       "num_core_5_languages": 4,
-      "total_videos": 7
+      "total_videos": 4
     },
     "late": {
       "canonical_name": "late",
@@ -133381,8 +130336,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -133637,52 +130591,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "later",
-            "video_file": "32321.mp4",
-            "relative_path": "ASL_WLASL/videos/32321.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "later",
-            "standardized_name": "Later_ASL.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_asymmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfinger2"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_asymmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -133693,7 +130601,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 6
+      "total_videos": 5
     },
     "laugh": {
       "canonical_name": "laugh",
@@ -138154,8 +135062,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -138409,96 +135316,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "like",
-            "video_file": "69389.mp4",
-            "relative_path": "ASL_WLASL/videos/69389.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "like",
-            "standardized_name": "Like_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hampinch12open",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "static_hold",
-            "contact_type": "touch",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hampinch12open"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [
-                "motion:static_hold"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "like",
-            "video_file": "33266.mp4",
-            "relative_path": "ASL_WLASL/videos/33266.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "like",
-            "standardized_name": "Like_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hampinch12open",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "static_hold",
-            "contact_type": "touch",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hampinch12open"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [
-                "motion:static_hold"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -138509,7 +135326,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 7
+      "total_videos": 5
     },
     "line": {
       "canonical_name": "line",
@@ -144438,8 +141255,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -144723,52 +141539,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "man",
-            "video_file": "34736.mp4",
-            "relative_path": "ASL_WLASL/videos/34736.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "man",
-            "standardized_name": "Man_ASL.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "linear",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:linear"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -144779,7 +141549,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 7
+      "total_videos": 6
     },
     "manage": {
       "canonical_name": "manage",
@@ -145120,8 +141890,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -145382,96 +142151,6 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "many",
-            "video_file": "34825.mp4",
-            "relative_path": "ASL_WLASL/videos/34825.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "many",
-            "standardized_name": "Many_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "many",
-            "video_file": "34826.mp4",
-            "relative_path": "ASL_WLASL/videos/34826.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "many",
-            "standardized_name": "Many_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -145482,7 +142161,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 7
+      "total_videos": 5
     },
     "map": {
       "canonical_name": "map",
@@ -153842,8 +150521,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -154127,52 +150805,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "mother",
-            "video_file": "36930.mp4",
-            "relative_path": "ASL_WLASL/videos/36930.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "mother",
-            "standardized_name": "Mother_ASL.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "static_hold",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:static_hold"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -154183,7 +150815,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 7
+      "total_videos": 6
     },
     "mountain": {
       "canonical_name": "mountain",
@@ -162637,8 +159269,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -162898,96 +159529,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "no",
-            "video_file": "38527.mp4",
-            "relative_path": "ASL_WLASL/videos/38527.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "no",
-            "standardized_name": "No_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger23",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "static_hold",
-            "contact_type": "close",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamfinger23"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [
-                "motion:static_hold"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "no",
-            "video_file": "38530.mp4",
-            "relative_path": "ASL_WLASL/videos/38530.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "no",
-            "standardized_name": "No_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger23",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "static_hold",
-            "contact_type": "close",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamfinger23"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [
-                "motion:static_hold"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -162998,7 +159539,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 7
+      "total_videos": 5
     },
     "no_one": {
       "canonical_name": "no_one",
@@ -165143,8 +161684,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -165400,96 +161940,6 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "now",
-            "video_file": "69413.mp4",
-            "relative_path": "ASL_WLASL/videos/69413.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "now",
-            "standardized_name": "Now_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamceeopen",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamceeopen"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "now",
-            "video_file": "38994.mp4",
-            "relative_path": "ASL_WLASL/videos/38994.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "now",
-            "standardized_name": "Now_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamceeopen",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamceeopen"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -165500,7 +161950,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 7
+      "total_videos": 5
     },
     "nowhere": {
       "canonical_name": "nowhere",
@@ -171583,8 +168033,7 @@
         "orange"
       ],
       "languages_present": [
-        "ISL",
-        "ASL_WLASL"
+        "ISL"
       ],
       "videos_by_language": {
         "ISL": [
@@ -171684,103 +168133,13 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "orange",
-            "video_file": "40117.mp4",
-            "relative_path": "ASL_WLASL/videos/40117.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "orange",
-            "standardized_name": "Orange_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfist",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "static_hold",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamfist"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:static_hold"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "orange",
-            "video_file": "69422.mp4",
-            "relative_path": "ASL_WLASL/videos/69422.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "orange",
-            "standardized_name": "Orange_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfist",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "static_hold",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamfist"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:static_hold"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
         "ISL"
       ],
       "num_core_5_languages": 1,
-      "total_videos": 4
+      "total_videos": 2
     },
     "order": {
       "canonical_name": "order",
@@ -218206,8 +214565,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -218460,140 +214818,6 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "sit",
-            "video_file": "09850.mp4",
-            "relative_path": "ASL_WLASL/videos/09850.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "chair",
-            "standardized_name": "Sit_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger23",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfinger23"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "sit",
-            "video_file": "09849.mp4",
-            "relative_path": "ASL_WLASL/videos/09849.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "chair",
-            "standardized_name": "Sit_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger23",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfinger23"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "sit",
-            "video_file": "09848.mp4",
-            "relative_path": "ASL_WLASL/videos/09848.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "chair",
-            "standardized_name": "Sit_ASL_3.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger23",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfinger23"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -218604,7 +214828,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 8
+      "total_videos": 5
     },
     "six": {
       "canonical_name": "six",
@@ -242044,112 +238268,6 @@
       "num_core_5_languages": 1,
       "total_videos": 1
     },
-    "table": {
-      "canonical_name": "table",
-      "display_title": "table",
-      "dictasign_concept_ids": [],
-      "aliases": [
-        "table"
-      ],
-      "languages_present": [
-        "ASL_WLASL"
-      ],
-      "videos_by_language": {
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "table",
-            "video_file": "56557.mp4",
-            "relative_path": "ASL_WLASL/videos/56557.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "table",
-            "standardized_name": "Table_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "static_hold",
-            "contact_type": "touch",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "table",
-            "video_file": "56556.mp4",
-            "relative_path": "ASL_WLASL/videos/56556.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "table",
-            "standardized_name": "Table_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerl",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "static_hold",
-            "contact_type": "touch",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerl"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
-        ]
-      },
-      "core_5_languages_present": [],
-      "num_core_5_languages": 0,
-      "total_videos": 2
-    },
     "tablet": {
       "canonical_name": "tablet",
       "display_title": "Tablet",
@@ -247739,112 +243857,6 @@
       "num_core_5_languages": 5,
       "total_videos": 5
     },
-    "thanksgiving": {
-      "canonical_name": "thanksgiving",
-      "display_title": "thanksgiving",
-      "dictasign_concept_ids": [],
-      "aliases": [
-        "thanksgiving"
-      ],
-      "languages_present": [
-        "ASL_WLASL"
-      ],
-      "videos_by_language": {
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "thanksgiving",
-            "video_file": "57632.mp4",
-            "relative_path": "ASL_WLASL/videos/57632.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "thanksgiving",
-            "standardized_name": "Thanksgiving_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "static_hold",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:static_hold"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "thanksgiving",
-            "video_file": "57629.mp4",
-            "relative_path": "ASL_WLASL/videos/57629.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "thanksgiving",
-            "standardized_name": "Thanksgiving_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "static_hold",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:static_hold"
-              ],
-              "movement_two_hand": []
-            }
-          }
-        ]
-      },
-      "core_5_languages_present": [],
-      "num_core_5_languages": 0,
-      "total_videos": 2
-    },
     "that": {
       "canonical_name": "that",
       "display_title": "That",
@@ -249110,8 +245122,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -249552,96 +245563,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "thin",
-            "video_file": "57936.mp4",
-            "relative_path": "ASL_WLASL/videos/57936.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "thin",
-            "standardized_name": "Thin_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hampinky",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hampinky"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "thin",
-            "video_file": "57937.mp4",
-            "relative_path": "ASL_WLASL/videos/57937.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "thin",
-            "standardized_name": "Thin_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hampinky",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hampinky"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -249652,7 +245573,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 11
+      "total_videos": 9
     },
     "thing": {
       "canonical_name": "thing",
@@ -272341,8 +268262,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "BSL": [
@@ -272551,96 +268471,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "walk",
-            "video_file": "62160.mp4",
-            "relative_path": "ASL_WLASL/videos/62160.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "walk",
-            "standardized_name": "Walk_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "walk",
-            "video_file": "62163.mp4",
-            "relative_path": "ASL_WLASL/videos/62163.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "walk",
-            "standardized_name": "Walk_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamflathand",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamflathand"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -272650,7 +268480,7 @@
         "LSF"
       ],
       "num_core_5_languages": 4,
-      "total_videos": 6
+      "total_videos": 4
     },
     "walking_stick": {
       "canonical_name": "walking_stick",
@@ -275237,8 +271067,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -275484,96 +271313,6 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "weather",
-            "video_file": "28110.mp4",
-            "relative_path": "ASL_WLASL/videos/28110.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "hot",
-            "standardized_name": "Weather_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamceeopen",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamceeopen"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:linear"
-              ],
-              "movement_two_hand": []
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "weather",
-            "video_file": "28111.mp4",
-            "relative_path": "ASL_WLASL/videos/28111.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "hot",
-            "standardized_name": "Weather_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamceeopen",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamceeopen"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:linear"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -275584,7 +271323,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 7
+      "total_videos": 5
     },
     "weaver": {
       "canonical_name": "weaver",
@@ -278262,8 +274001,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -278523,96 +274261,6 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "what",
-            "video_file": "62967.mp4",
-            "relative_path": "ASL_WLASL/videos/62967.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "what",
-            "standardized_name": "What_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfinger2"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "what",
-            "video_file": "62968.mp4",
-            "relative_path": "ASL_WLASL/videos/62968.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "what",
-            "standardized_name": "What_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmu",
-            "palm_seq": [
-              "hampalmu"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "linear",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfinger2"
-              ],
-              "orientation": [
-                "hampalmu"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -278623,7 +274271,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 7
+      "total_videos": 5
     },
     "what_time": {
       "canonical_name": "what_time",
@@ -280229,8 +275877,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -280486,52 +276133,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "white",
-            "video_file": "63204.mp4",
-            "relative_path": "ASL_WLASL/videos/63204.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "white",
-            "standardized_name": "White_ASL.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamceeopen",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "linear",
-            "contact_type": "touch",
-            "body_zone": "torso",
-            "modules": {
-              "handshape": [
-                "hamceeopen"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamchest"
-              ],
-              "movement_single": [
-                "motion:linear"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -280542,7 +276143,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 6
+      "total_videos": 5
     },
     "white_gourd": {
       "canonical_name": "white_gourd",
@@ -280627,8 +276228,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -280891,52 +276491,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "who",
-            "video_file": "63227.mp4",
-            "relative_path": "ASL_WLASL/videos/63227.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "who",
-            "standardized_name": "Who_ASL.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "circular",
-            "contact_type": "free_space",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamfinger2"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:circular"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -280947,7 +276501,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 6
+      "total_videos": 5
     },
     "whole": {
       "canonical_name": "whole",
@@ -285157,8 +280711,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -285446,52 +280999,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "woman",
-            "video_file": "63667.mp4",
-            "relative_path": "ASL_WLASL/videos/63667.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "woman",
-            "standardized_name": "Woman_ASL.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfist",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "linear",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamfist"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:linear"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -285502,7 +281009,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 7
+      "total_videos": 6
     },
     "wonderful": {
       "canonical_name": "wonderful",
@@ -288389,8 +283896,7 @@
         "wrong"
       ],
       "languages_present": [
-        "ISL",
-        "ASL_WLASL"
+        "ISL"
       ],
       "videos_by_language": {
         "ISL": [
@@ -288441,59 +283947,13 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "wrong",
-            "video_file": "64088.mp4",
-            "relative_path": "ASL_WLASL/videos/64088.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "wrong",
-            "standardized_name": "Wrong_ASL.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalml",
-            "palm_seq": [
-              "hampalml"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfinger2345",
-            "ext_finger": "hamextfingerd",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "static_hold",
-            "contact_type": "touch",
-            "body_zone": "head_face",
-            "modules": {
-              "handshape": [
-                "hamfinger2345"
-              ],
-              "orientation": [
-                "hampalml"
-              ],
-              "fingerdirection": [
-                "hamextfingerd"
-              ],
-              "location": [
-                "hamhead"
-              ],
-              "movement_single": [
-                "motion:static_hold"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
         "ISL"
       ],
       "num_core_5_languages": 1,
-      "total_videos": 2
+      "total_videos": 1
     },
     "x": {
       "canonical_name": "x",
@@ -288707,8 +284167,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "BSL": [
@@ -288958,96 +284417,6 @@
               ]
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "year",
-            "video_file": "64211.mp4",
-            "relative_path": "ASL_WLASL/videos/64211.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "year",
-            "standardized_name": "Year_ASL_1.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfist",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "circular",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfist"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          },
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "year",
-            "video_file": "64212.mp4",
-            "relative_path": "ASL_WLASL/videos/64212.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "year",
-            "standardized_name": "Year_ASL_2.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfist",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "two_handed_symmetric",
-            "hand_group": "two_handed",
-            "motion_type": "circular",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfist"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [],
-              "movement_two_hand": [
-                "two_handed_symmetric"
-              ]
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -289057,7 +284426,7 @@
         "LSF"
       ],
       "num_core_5_languages": 4,
-      "total_videos": 7
+      "total_videos": 5
     },
     "yellow": {
       "canonical_name": "yellow",
@@ -289356,8 +284725,7 @@
         "BSL",
         "DGS",
         "GSL",
-        "LSF",
-        "ASL_WLASL"
+        "LSF"
       ],
       "videos_by_language": {
         "ISL": [
@@ -289604,52 +284972,6 @@
               "movement_two_hand": []
             }
           }
-        ],
-        "ASL_WLASL": [
-          {
-            "language": "ASL_WLASL",
-            "canonical_name": "yes",
-            "video_file": "69546.mp4",
-            "relative_path": "ASL_WLASL/videos/69546.mp4",
-            "sigml_file": null,
-            "sigml_rel_path": null,
-            "native_gloss": "yes",
-            "standardized_name": "Yes_ASL.mp4",
-            "file_exists": true,
-            "is_corrupt_0byte": false,
-            "is_duplicate_video": false,
-            "has_sigml": false,
-            "palm_orientation": "hampalmd",
-            "palm_seq": [
-              "hampalmd"
-            ],
-            "palm_behavior": "steady_single",
-            "handshape": "hamfist",
-            "ext_finger": "hamextfingeru",
-            "two_handed": "one_handed",
-            "hand_group": "one_handed",
-            "motion_type": "wrist_or_finger",
-            "contact_type": "free_space",
-            "body_zone": "neutral_space",
-            "modules": {
-              "handshape": [
-                "hamfist"
-              ],
-              "orientation": [
-                "hampalmd"
-              ],
-              "fingerdirection": [
-                "hamextfingeru"
-              ],
-              "location": [
-                "hamneutralspace"
-              ],
-              "movement_single": [
-                "motion:wrist_or_finger"
-              ],
-              "movement_two_hand": []
-            }
-          }
         ]
       },
       "core_5_languages_present": [
@@ -289660,7 +284982,7 @@
         "LSF"
       ],
       "num_core_5_languages": 5,
-      "total_videos": 6
+      "total_videos": 5
     },
     "yesterday": {
       "canonical_name": "yesterday",
@@ -291103,70 +286425,69 @@
     "handshape": {
       "hamthumboutmod": 1685,
       "hamthumbacrossmod": 1354,
-      "hamflathand": 1276,
-      "hamfinger2": 1219,
-      "hamfingerstraightmod": 984,
-      "hamfinger2345": 965,
-      "hamfist": 853,
+      "hamflathand": 1236,
+      "hamfinger2": 1202,
+      "hamfingerstraightmod": 980,
+      "hamfinger2345": 964,
+      "hamfist": 841,
       "hamfingerbendmod": 572,
       "hamfingerhookmod": 397,
       "hamthumbopenmod": 381,
       "hamfinger23spread": 343,
       "hampinchall": 316,
-      "hamfinger23": 246,
-      "hampinch12open": 245,
-      "hampinch12": 152,
-      "hamcee12": 139,
+      "hampinch12open": 243,
+      "hamfinger23": 238,
+      "hampinch12": 150,
+      "hamcee12": 133,
       "hamceeall": 106,
       "hamdoublehooked": 46,
       "hamdoublebent": 31,
-      "hamceeopen": 27,
       "hampinchopen": 21,
-      "hampinky": 2
+      "hamceeopen": 20
     },
     "orientation": {
-      "hampalml": 2127,
-      "hampalmd": 1745,
+      "hampalml": 2095,
+      "hampalmd": 1710,
       "hampalmdl": 770,
-      "hampalmu": 719,
+      "hampalmu": 685,
       "hampalmul": 505,
       "hampalmdr": 167,
       "hampalmr": 112,
       "hampalmur": 32
     },
     "fingerdirection": {
-      "hamextfingeru": 1574,
+      "hamextfingeru": 1510,
       "hamextfingero": 1195,
       "hamextfingerol": 1091,
       "hamextfingerul": 973,
       "hamextfingeruo": 742,
-      "hamextfingerl": 700,
+      "hamextfingerl": 681,
       "hamextfingeror": 153,
       "hamextfingerdo": 126,
       "hamextfingerui": 118,
       "hamextfingerdl": 109,
-      "hamextfingerd": 109,
+      "hamextfingerd": 91,
       "hamextfingerur": 90,
       "hamextfingeril": 79,
       "hamextfingeri": 28,
       "hamextfingerr": 13,
       "hamextfingerdr": 8,
-      "hamextfingerir": 4,
-      "hamextfingerdi": 4
+      "hamextfingerdi": 4,
+      "hamextfingerir": 4
     },
     "location": {
       "hamlrat": 1511,
-      "hamchest": 1315,
+      "hamchest": 1282,
       "hamshoulders": 1234,
       "hampalm": 479,
       "hamshouldertop": 367,
       "hamlrbeside": 314,
       "hamstomach": 256,
       "hamforehead": 212,
-      "hamhead": 204,
       "hamchin": 185,
       "hamhandback": 182,
       "hamlips": 175,
+      "hamhead": 171,
       "hamneck": 164,
       "hamthumbside": 132,
       "hamcheek": 127,
@@ -291177,11 +286498,10 @@
       "hamear": 61,
       "hamnose": 60,
       "hamheadtop": 47,
-      "hamneutralspace": 35,
       "hambelowstomach": 34,
       "hamearlobe": 18,
-      "hamtongue": 18,
       "hamteeth": 18,
+      "hamtongue": 18,
       "hamlowerarm": 16,
       "hamelbow": 15,
       "hamupperarm": 3
@@ -291208,16 +286528,16 @@
       "hamcirclei": 54,
       "hamarcr": 53,
       "hamarcd": 48,
-      "hammoveol": 44,
       "hamcircleu": 44,
+      "hammoveol": 44,
       "hamnodding": 38,
       "hamcirclel": 34,
       "hammoveuo": 34,
       "hammoveui": 30,
-      "hamslow": 29,
       "hammoveil": 29,
-      "hamwavy": 27,
+      "hamslow": 29,
       "hamarcl": 27,
+      "hamwavy": 27,
       "hammovedr": 24,
       "hammoveur": 23,
       "hamstircw": 23,
@@ -291225,29 +286545,25 @@
       "hammoveir": 19,
       "hamtwisting": 18,
       "hamcircleo": 17,
-      "motion:static_hold": 17,
-      "motion:wrist_or_finger": 15,
       "hammoveul": 15,
       "hamzigzag": 13,
-      "motion:linear": 12,
-      "hamrepeatcontinue": 12,
       "hamcircled": 12,
+      "hamrepeatcontinue": 12,
       "hamcircleol": 11,
       "hamrepeatcontinueseveral": 10,
       "hammovedi": 9,
-      "hamnomotion": 7,
       "hamcircler": 7,
+      "hamnomotion": 7,
       "hamcircleir": 6,
       "hamcircledl": 2,
       "hamcircleul": 2,
-      "hamcircleor": 1,
-      "hamcircleur": 1,
-      "hamcircledr": 1,
-      "hammovecross": 1,
-      "hamcircleui": 1,
       "hamcircledi": 1,
-      "motion:circular": 1,
-      "hamcircleil": 1
+      "hamcircledr": 1,
+      "hamcircleil": 1,
+      "hamcircleor": 1,
+      "hamcircleui": 1,
+      "hamcircleur": 1,
+      "hammovecross": 1
     },
     "movement_two_hand": {
       "hamparbegin": 2068,
@@ -291266,8 +286582,8 @@
       "hamnomotion": 226,
       "hamfast": 199,
       "hamarcu": 194,
-      "hammoveor": 147,
       "hammovedo": 147,
+      "hammoveor": 147,
       "hamarcd": 137,
       "hammovei": 129,
       "hamalternatingmotion": 120,
@@ -291275,8 +286591,8 @@
       "hammovedl": 104,
       "hamarcr": 94,
       "hammoveol": 89,
-      "hammoveur": 85,
       "hamfingerplay": 85,
+      "hammoveur": 85,
       "hamarcl": 81,
       "hammovedr": 70,
       "hamcircleo": 66,
@@ -291287,15 +286603,14 @@
       "hamslow": 56,
       "hammoveil": 55,
       "hamrepeatreverse": 51,
-      "two_handed_symmetric": 51,
       "hamcirclei": 48,
       "hamtwisting": 41,
       "hamswinging": 39,
       "hambrushing": 38,
       "hamnodding": 34,
       "hammoveui": 32,
-      "hamwavy": 30,
       "hammoveul": 30,
+      "hamwavy": 30,
       "hamcircled": 28,
       "hamrepeatcontinue": 25,
       "hamrepeatcontinueseveral": 25,
@@ -291306,15 +286621,14 @@
       "hamstircw": 13,
       "hamzigzag": 11,
       "hamcircleir": 7,
-      "two_handed_asymmetric": 5,
       "hamcircleil": 4,
       "hamstirccw": 4,
       "hamcircledl": 3,
       "hamcircledo": 2,
       "hamcircleui": 2,
       "hamcircleur": 2,
-      "hamcircleul": 1,
       "hamcircleor": 1,
+      "hamcircleul": 1,
       "hamcircleuo": 1
     }
   }
