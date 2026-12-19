@@ -246,24 +246,85 @@ def extract_strict_module_tags_from_tokens(tags, hand_group):
     return mods
 
 
+AUGMENTATION_TYPES = [
+    "crop_main_panel_upscale",
+    "upscale_640x480",
+    "background_replacement",
+    "brightness_contrast",
+    "color_hue_saturation",
+    "gaussian_blur",
+    "compression_artefacts",
+    "sensor_noise",
+    "scale_shift",
+    "small_rotation",
+    "speed_change",
+    "start_end_trim",
+    "frame_dropout",
+    "occlusion_patch",
+]
+
+AUG_SHORT_NAMES = {
+    "crop_main_panel_upscale": "crop_upscale",
+    "upscale_640x480": "upscale_640x480",
+    "background_replacement": "bg_replace",
+    "brightness_contrast": "brightness_contrast",
+    "color_hue_saturation": "color_jitter",
+    "gaussian_blur": "gaussian_blur",
+    "compression_artefacts": "compression",
+    "sensor_noise": "sensor_noise",
+    "scale_shift": "scale_shift",
+    "small_rotation": "small_rotation",
+    "speed_change": "speed_change",
+    "start_end_trim": "start_end_trim",
+    "frame_dropout": "frame_dropout",
+    "occlusion_patch": "occlusion_patch",
+}
+
+
+def resolve_lang_video_relpath(lang, vf):
+    """Resolves a video filename across original_videos/ or videos/."""
+    for sub in ("original_videos", "videos"):
+        cand = os.path.join(DATASET_DIR, lang, sub, vf)
+        if os.path.exists(cand):
+            return f"{lang}/{sub}/{vf}"
+    return f"{lang}/original_videos/{vf}"
+
+
 def format_title_word(canon_slug):
     """Formats canonical slug into clean Title_Case (e.g. 'one' -> 'One', 'good_morning' -> 'Good_Morning')."""
     return "_".join(part.capitalize() for part in canon_slug.split("_") if part)
 
 
 def assign_clean_standardized_names(groups):
-    """Assigns clean <Word>_<LANG>.<ext> names (adding _1, _2 when multiple clips share a word+lang)."""
+    """Assigns clean <Word>_<LANG>.<ext> names for originals and <Word>_<LANG>_aug_<type>.<ext> for augmented clips."""
     for canon, grp in groups.items():
         title_word = format_title_word(canon)
         for lg, items in grp["videos_by_language"].items():
             short_lg = "ASL" if lg == "ASL_WLASL" else lg
-            n = len(items)
-            for idx, it in enumerate(items, start=1):
+            originals = [it for it in items if not it.get("is_augmented")]
+            augmented = [it for it in items if it.get("is_augmented")]
+
+            n_orig = len(originals)
+            for idx, it in enumerate(originals, start=1):
                 ext = os.path.splitext(it.get("video_file", ".mp4"))[1] or ".mp4"
-                if n == 1:
+                if n_orig == 1:
                     it["standardized_name"] = f"{title_word}_{short_lg}{ext}"
                 else:
                     it["standardized_name"] = f"{title_word}_{short_lg}_{idx}{ext}"
+
+            aug_counts = Counter(it.get("augmentation_type") or "aug" for it in augmented)
+            aug_seen = Counter()
+            for it in augmented:
+                ext = os.path.splitext(it.get("video_file", ".mp4"))[1] or ".mp4"
+                atype = it.get("augmentation_type") or "aug"
+                short_aug = AUG_SHORT_NAMES.get(atype, atype)
+                aug_seen[atype] += 1
+                if aug_counts[atype] == 1:
+                    it["standardized_name"] = f"{title_word}_{short_lg}_aug_{short_aug}{ext}"
+                else:
+                    it["standardized_name"] = f"{title_word}_{short_lg}_aug_{short_aug}_{aug_seen[atype]}{ext}"
+
+            grp["videos_by_language"][lg] = originals + augmented
 
 
 def normalize_slug(text):
@@ -451,7 +512,7 @@ def build_index():
     dgs_gt = {int(r["concept_id"]): r for r in csv.DictReader(open(os.path.join(DATASET_DIR, "DGS", "dgs_ground_truth_labels.csv"), encoding="utf-8"))}
 
     dgs_vid_lookup = {}
-    for sub in ("extra_videos", "reference_videos", "videos"):
+    for sub in ("extra_videos", "reference_videos", "original_videos", "videos"):
         sdir = os.path.join(DATASET_DIR, "DGS", sub)
         if os.path.exists(sdir):
             for fn in os.listdir(sdir):
@@ -515,7 +576,7 @@ def build_index():
         if cid in bsl_m:
             bx = bsl_m[cid]
             vf, sf = bx["video_file"], bx["sigml_file"]
-            rel_p = f"BSL/videos/{vf}"
+            rel_p = resolve_lang_video_relpath("BSL", vf)
             sig = parse_sigml_full(os.path.join(DATASET_DIR, "BSL", "sigml", sf))
             grp["videos_by_language"]["BSL"].append({
                 "language": "BSL",
@@ -527,6 +588,8 @@ def build_index():
                 "native_gloss": bx.get("gloss", ""),
                 "concept_id": cid,
                 "standardized_name": f"{canon}__BSL__{vf}",
+                "is_augmented": False,
+                "augmentation_type": None,
                 **annotate_file_health("BSL", rel_p),
                 **sig,
             })
@@ -550,6 +613,8 @@ def build_index():
                 "native_gloss": g_gloss,
                 "concept_id": cid,
                 "standardized_name": f"{canon}__DGS__{vf}",
+                "is_augmented": False,
+                "augmentation_type": None,
                 **annotate_file_health("DGS", rel_p),
                 **sig,
             })
@@ -557,7 +622,7 @@ def build_index():
         if cid in gsl_m:
             gx = gsl_m[cid]
             vf, sf = gx["video_file"], gx["sigml_file"]
-            rel_p = f"GSL/videos/{vf}"
+            rel_p = resolve_lang_video_relpath("GSL", vf)
             sig = parse_sigml_full(os.path.join(DATASET_DIR, "GSL", "sigml", sf))
             grp["videos_by_language"]["GSL"].append({
                 "language": "GSL",
@@ -569,6 +634,8 @@ def build_index():
                 "native_gloss": gx.get("gloss", ""),
                 "concept_id": cid,
                 "standardized_name": f"{canon}__GSL__{vf}",
+                "is_augmented": False,
+                "augmentation_type": None,
                 **annotate_file_health("GSL", rel_p),
                 **sig,
             })
@@ -576,7 +643,7 @@ def build_index():
         if cid in lsf_m:
             lx = lsf_m[cid]
             vf, sf = lx["video_file"], lx["sigml_file"]
-            rel_p = f"LSF/videos/{vf}"
+            rel_p = resolve_lang_video_relpath("LSF", vf)
             sig = parse_sigml_full(os.path.join(DATASET_DIR, "LSF", "sigml", sf))
             grp["videos_by_language"]["LSF"].append({
                 "language": "LSF",
@@ -589,6 +656,8 @@ def build_index():
                 "native_word_fr": lx.get("concept_word", ""),
                 "concept_id": cid,
                 "standardized_name": f"{canon}__LSF__{vf}",
+                "is_augmented": False,
+                "augmentation_type": None,
                 **annotate_file_health("LSF", rel_p),
                 **sig,
             })
@@ -601,7 +670,7 @@ def build_index():
             vf = r["filename"].strip()
             if gword in dgs_german_stem_to_canon:
                 canon = dgs_german_stem_to_canon[gword]
-                rel_p = f"DGS/videos/{vf}"
+                rel_p = resolve_lang_video_relpath("DGS", vf)
                 groups[canon]["videos_by_language"]["DGS"].append({
                     "language": "DGS",
                     "canonical_name": canon,
@@ -612,6 +681,8 @@ def build_index():
                     "native_gloss": f"{r['word']} (SignDict)",
                     "concept_id": None,
                     "standardized_name": f"{canon}__DGS_SignDict__{vf}",
+                    "is_augmented": False,
+                    "augmentation_type": None,
                     **annotate_file_health("DGS", rel_p),
                     **parse_sigml_full(None),
                 })
@@ -690,9 +761,42 @@ def build_index():
                 "sigml_rel_path": f"ISL/sigml/{sf}" if sf else None,
                 "native_gloss": title,
                 "standardized_name": f"{canon}__ISL__{fn.replace(' ', '_')}",
+                "is_augmented": False,
+                "augmentation_type": None,
                 **health,
                 **sig,
             })
+
+    # Index DGS and GSL augmented videos from <LANG>/augmented_videos/<aug_type>/<video_file>
+    for aug_lang in ("DGS", "GSL"):
+        aug_root = os.path.join(DATASET_DIR, aug_lang, "augmented_videos")
+        if not os.path.isdir(aug_root):
+            continue
+        extra_dirs = sorted(d for d in os.listdir(aug_root) if os.path.isdir(os.path.join(aug_root, d)) and d not in AUGMENTATION_TYPES)
+        ordered_aug_types = [a for a in AUGMENTATION_TYPES if os.path.isdir(os.path.join(aug_root, a))] + extra_dirs
+        for canon, grp in groups.items():
+            orig_items = [it for it in grp["videos_by_language"].get(aug_lang, []) if not it.get("is_augmented")]
+            for orig in orig_items:
+                vf = orig.get("video_file")
+                if not vf:
+                    continue
+                for atype in ordered_aug_types:
+                    aug_full = os.path.join(aug_root, atype, vf)
+                    if not os.path.exists(aug_full):
+                        continue
+                    aug_rel = f"{aug_lang}/augmented_videos/{atype}/{vf}"
+                    aug_sz = os.path.getsize(aug_full)
+                    aug_entry = dict(orig)
+                    aug_entry.update({
+                        "relative_path": aug_rel,
+                        "is_augmented": True,
+                        "augmentation_type": atype,
+                        "source_video_path": orig.get("relative_path"),
+                        "file_exists": True,
+                        "is_corrupt_0byte": (aug_sz == 0),
+                        "is_duplicate_video": False,
+                    })
+                    grp["videos_by_language"][aug_lang].append(aug_entry)
 
     LANG_ORDER = ["ISL", "BSL", "DGS", "GSL", "LSF"]
     FIVE_CORE = ["ISL", "BSL", "DGS", "GSL", "LSF"]
@@ -712,7 +816,14 @@ def build_index():
     assign_clean_standardized_names(final_groups)
 
     payload = {
-        "naming_convention": "<Word>_<LANG>.<ext> (e.g. One_ISL.mp4, One_BSL.mp4, One_DGS.mp4, One_GSL.mp4, One_LSF.mp4)",
+        "naming_convention": "<Word>_<LANG>.<ext> (originals) and <Word>_<LANG>_aug_<type>.<ext> (augmented)",
+        "augmentation_types": sorted({
+            it["augmentation_type"]
+            for g in final_groups.values()
+            for items in g["videos_by_language"].values()
+            for it in items
+            if it.get("augmentation_type")
+        }),
         "total_concept_groups": len(final_groups),
         "groups_spanning_all_5_core_languages": sum(1 for g in final_groups.values() if g["num_core_5_languages"] == 5),
         "groups_spanning_4_plus_core_languages": sum(1 for g in final_groups.values() if g["num_core_5_languages"] >= 4),
@@ -724,8 +835,89 @@ def build_index():
     return payload
 
 
+def sync_augmented_videos_into_groups(groups):
+    """Refreshes DGS and GSL augmented_videos/<aug_type>/ entries and resolves original_videos paths."""
+    for canon, grp in groups.items():
+        for lg, items in grp["videos_by_language"].items():
+            cleaned = []
+            for it in items:
+                if it.get("is_augmented"):
+                    continue
+                it.setdefault("is_augmented", False)
+                it.setdefault("augmentation_type", None)
+                rel_p = it.get("relative_path", "")
+                if rel_p:
+                    full_p = os.path.join(DATASET_DIR, rel_p.replace("/", os.sep))
+                    if not os.path.exists(full_p) and "/videos/" in rel_p:
+                        alt_rel = rel_p.replace("/videos/", "/original_videos/", 1)
+                        if os.path.exists(os.path.join(DATASET_DIR, alt_rel.replace("/", os.sep))):
+                            it["relative_path"] = alt_rel
+                            it["file_exists"] = True
+                cleaned.append(it)
+            grp["videos_by_language"][lg] = cleaned
+
+    for aug_lang in ("DGS", "GSL"):
+        aug_root = os.path.join(DATASET_DIR, aug_lang, "augmented_videos")
+        if not os.path.isdir(aug_root):
+            continue
+        extra_dirs = sorted(d for d in os.listdir(aug_root) if os.path.isdir(os.path.join(aug_root, d)) and d not in AUGMENTATION_TYPES)
+        ordered_aug_types = [a for a in AUGMENTATION_TYPES if os.path.isdir(os.path.join(aug_root, a))] + extra_dirs
+        for canon, grp in groups.items():
+            orig_items = [it for it in grp["videos_by_language"].get(aug_lang, []) if not it.get("is_augmented")]
+            for orig in orig_items:
+                vf = orig.get("video_file")
+                if not vf:
+                    continue
+                for atype in ordered_aug_types:
+                    aug_full = os.path.join(aug_root, atype, vf)
+                    if not os.path.exists(aug_full):
+                        continue
+                    aug_rel = f"{aug_lang}/augmented_videos/{atype}/{vf}"
+                    aug_sz = os.path.getsize(aug_full)
+                    aug_entry = dict(orig)
+                    aug_entry.update({
+                        "relative_path": aug_rel,
+                        "is_augmented": True,
+                        "augmentation_type": atype,
+                        "source_video_path": orig.get("relative_path"),
+                        "file_exists": True,
+                        "is_corrupt_0byte": (aug_sz == 0),
+                        "is_duplicate_video": False,
+                    })
+                    grp["videos_by_language"][aug_lang].append(aug_entry)
+
+    for grp in groups.values():
+        grp["total_videos"] = sum(len(v) for v in grp["videos_by_language"].values())
+
+    assign_clean_standardized_names(groups)
+
+
+def refresh_index_from_existing():
+    """Updates existing cross_language_similar_videos.json with augmented videos and standardized names."""
+    with open(INDEX_PATH, "r", encoding="utf-8") as f:
+        payload = json.load(f)
+    groups = payload["groups"]
+    sync_augmented_videos_into_groups(groups)
+    payload["naming_convention"] = "<Word>_<LANG>.<ext> (originals) and <Word>_<LANG>_aug_<type>.<ext> (augmented)"
+    payload["augmentation_types"] = sorted({
+        it["augmentation_type"]
+        for g in groups.values()
+        for items in g["videos_by_language"].values()
+        for it in items
+        if it.get("augmentation_type")
+    })
+    with open(INDEX_PATH, "w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2, ensure_ascii=False)
+    return payload
+
+
 def load_index(force_rebuild=False):
     if force_rebuild or not os.path.exists(INDEX_PATH):
+        bsl_manifest = os.path.join(DATASET_DIR, "BSL", "bsl_dataset_manifest.json")
+        if os.path.exists(bsl_manifest):
+            return build_index()
+        if os.path.exists(INDEX_PATH):
+            return refresh_index_from_existing()
         return build_index()
     with open(INDEX_PATH, "r", encoding="utf-8") as f:
         return json.load(f)
@@ -745,8 +937,27 @@ def video_matches_filters(
     contact=None,
     zone=None,
     clean_only=False,
+    include_augmented=True,
+    aug_type=None,
 ):
     """Returns True if a single video entry satisfies all active filters."""
+    is_aug = bool(item.get("is_augmented"))
+    if not include_augmented and is_aug:
+        return False
+    if aug_type and aug_type != "all":
+        at_norm = aug_type.lower()
+        if at_norm == "original":
+            if is_aug:
+                return False
+        elif at_norm == "augmented_only":
+            if not is_aug:
+                return False
+        else:
+            wanted_types = {x.strip().lower() for x in str(aug_type).split(",") if x.strip() and x.strip() != "all"}
+            item_at = (item.get("augmentation_type") or "").lower()
+            item_short = AUG_SHORT_NAMES.get(item_at, item_at).lower()
+            if item_at not in wanted_types and item_short not in wanted_types:
+                return False
     if languages and item.get("language") not in languages:
         return False
     if clean_only:
@@ -865,6 +1076,8 @@ def filter_videos(
     zone=None,
     clean_only=False,
     only_5lang=False,
+    include_augmented=True,
+    aug_type=None,
 ):
     """
     Unified word + multi-attribute filter engine.
@@ -936,6 +1149,8 @@ def filter_videos(
                     contact=contact,
                     zone=zone,
                     clean_only=clean_only,
+                    include_augmented=include_augmented,
+                    aug_type=aug_type,
                 )
             ]
             if kept:
@@ -1038,6 +1253,8 @@ def main():
     parser.add_argument("--zone", choices=["all", "head", "torso", "neutral", "hand"], default="all", help="Filter by body signing zone")
     parser.add_argument("--clean-only", action="store_true", help="Exclude 0-byte, unlabeled, empty-SiGML, and duplicate videos")
     parser.add_argument("--only-5lang", action="store_true", help="Restrict to the 289 words shared across all 5 languages")
+    parser.add_argument("--no-augmented", action="store_true", help="Exclude augmented videos and show originals only")
+    parser.add_argument("--aug-type", default="all", help="Filter by augmentation type (e.g. gaussian_blur, color_hue_saturation, original, augmented_only)")
     parser.add_argument("--export", help="Export filtered video list to .csv or .json")
     parser.add_argument("--rebuild", action="store_true", help="Force rebuild of master index JSON")
     parser.add_argument("--stats", action="store_true", help="Show dataset-wide grouping stats")
@@ -1067,6 +1284,8 @@ def main():
         zone=args.zone,
         clean_only=args.clean_only,
         only_5lang=args.only_5lang,
+        include_augmented=(not args.no_augmented),
+        aug_type=args.aug_type,
     )
     print_filtered_result(res)
     if args.export:

@@ -561,6 +561,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
   .t-sym { background: var(--amber-bg); color: var(--amber-tx); }
   .t-asym { background: var(--purple-bg); color: var(--purple-tx); }
   .t-warn { background: var(--rose-bg); color: var(--rose-tx); }
+  .t-aug { background: #e0f2fe; color: #0369a1; }
 
   .card-title {
     font-weight: 700;
@@ -972,6 +973,12 @@ HTML_PAGE = r"""<!DOCTYPE html>
       </div>
 
       <div class="meta-controls">
+        <select id="augTypeSelect" style="width:auto;padding:7px 10px;font-size:0.82rem;border-radius:8px;" title="Filter by Augmentation Type">
+          <option value="all">All (Orig + Aug)</option>
+          <option value="original">Originals Only</option>
+          <option value="augmented_only">Augmented Only</option>
+        </select>
+        <label><input type="checkbox" id="includeAug" checked /> Include Augmented</label>
         <label><input type="checkbox" id="cleanOnly" /> Clean Only</label>
         <label><input type="checkbox" id="only5Lang" /> All-5-Lang Words</label>
         <button class="btn-sm" onclick="resetFilters()">Reset</button>
@@ -1114,6 +1121,15 @@ async function loadMeta() {
   const d = await r.json();
   moduleCatalog = d.module_tag_catalog || {};
   allWordsList = d.words || [];
+  const augSel = document.getElementById('augTypeSelect');
+  if (augSel && Array.isArray(d.augmentation_types)) {
+    const cur = augSel.value;
+    augSel.innerHTML = `<option value="all">All (Orig + Aug)</option>
+      <option value="original">Originals Only</option>
+      <option value="augmented_only">Augmented Only</option>` +
+      d.augmentation_types.map(a => `<option value="${esc(a)}">Aug: ${esc(a)}</option>`).join('');
+    if (cur) augSel.value = cur;
+  }
   document.getElementById('wordsTotalBadge').textContent = String(allWordsList.length);
   document.getElementById('wordsModalCount').textContent = String(allWordsList.length);
 }
@@ -1276,6 +1292,8 @@ function resetFilters() {
   onModuleChange();
   handedVal = 'all';
   document.querySelectorAll('#handedGroup .seg-btn').forEach((b, i) => b.classList.toggle('active', i === 0));
+  document.getElementById('includeAug').checked = true;
+  document.getElementById('augTypeSelect').value = 'all';
   document.getElementById('cleanOnly').checked = false;
   document.getElementById('only5Lang').checked = false;
   page = 1;
@@ -1292,6 +1310,8 @@ function getParams(extra = {}) {
     handed: handedVal,
     module: mods.length ? mods.join(',') : 'all',
     module_tag: tags.length ? tags.join(',') : 'all',
+    include_aug: document.getElementById('includeAug').checked ? '1' : '0',
+    aug_type: document.getElementById('augTypeSelect').value || 'all',
     clean_only: document.getElementById('cleanOnly').checked ? '1' : '0',
     only_5lang: document.getElementById('only5Lang').checked ? '1' : '0',
     page: String(page),
@@ -1367,6 +1387,7 @@ async function runSearch() {
             <div class="tags">
               <span class="tag t-lang">${esc(lg)}</span>
               <span class="tag ${hClass}">${esc(hLabel)}</span>
+              ${it.is_augmented ? `<span class="tag t-aug" title="${esc(it.augmentation_type || 'augmented')}">Aug: ${esc(it.augmentation_type || 'aug')}</span>` : ''}
               ${it.is_corrupt_0byte ? '<span class="tag t-warn">0-byte</span>' : ''}
             </div>
             <div class="card-title" title="Original: ${esc(it.relative_path)}">${esc(it.standardized_name || it.video_file)}</div>
@@ -1611,7 +1632,7 @@ document.querySelectorAll('.langCb').forEach(cb => {
 document.querySelectorAll('.modCb').forEach(cb => {
   cb.addEventListener('change', onModuleChange);
 });
-['cleanOnly', 'only5Lang'].forEach(id => {
+['includeAug', 'augTypeSelect', 'cleanOnly', 'only5Lang'].forEach(id => {
   document.getElementById(id).addEventListener('change', () => { page = 1; runSearch(); });
 });
 
@@ -1686,6 +1707,8 @@ class ExplorerHandler(BaseHTTPRequestHandler):
             module_tag=qs.get("module_tag", ["all"])[0],
             clean_only=(qs.get("clean_only", ["0"])[0] == "1"),
             only_5lang=(qs.get("only_5lang", ["0"])[0] == "1"),
+            include_augmented=(qs.get("include_aug", ["1"])[0] == "1"),
+            aug_type=qs.get("aug_type", ["all"])[0],
         )
 
     def do_POST(self):
@@ -1752,6 +1775,7 @@ class ExplorerHandler(BaseHTTPRequestHandler):
             ]
             payload = {
                 "module_tag_catalog": INDEX_CACHE.get("module_tag_catalog", {}),
+                "augmentation_types": INDEX_CACHE.get("augmentation_types", []),
                 "words": words,
             }
             body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
@@ -1790,6 +1814,7 @@ class ExplorerHandler(BaseHTTPRequestHandler):
             res = self._query_filter(qs)
             fields = [
                 "standardized_name", "canonical_name", "language", "video_file",
+                "is_augmented", "augmentation_type",
                 "relative_path", "hand_group", "two_handed",
                 "handshape", "palm_orientation", "ext_finger",
                 "motion_type", "contact_type", "body_zone", "sigml_file",
